@@ -36,8 +36,8 @@ I am a passionate Full-Stack Developer currently pursuing a **Master's Degree in
 ---
 
 ### 📊 GitHub Stats
-![Attilio's GitHub stats](https://github-readme-stats.vercel.app/api?username=Narkowz&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Narkowz&layout=compact&theme=radical)
+![Attilio's GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=Narkowz&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Narkowz&layout=compact&theme=radical)
 
 ---
 
