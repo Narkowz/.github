@@ -51,4 +51,4 @@ I am a passionate Full-Stack Developer currently pursuing a **Master's Degree in
 ---
 
 ### ✨ Thank you for stopping by!
-> "Thank you for taking the time to visit my profile. Whether you're here for a potential collaboration, a career opportunity, or just out of technical curiosity, I truly appreciate your interest!"
+> Thank you for taking the time to visit my profile. Whether you're here for a potential collaboration, a career opportunity, or just out of technical curiosity, I truly appreciate your interest!
