@@ -41,9 +41,14 @@ I am a passionate Full-Stack Developer currently pursuing a **Master's Degree in
 
 ---
 
-### 📬 Connect with me
+### 📬 Get in Touch
+* **Email**: [📧 Click here to send me an email](mailto:attilio.jaeger@epitech.eu)
+* **LinkedIn**: [<img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/attilio-jaeger-a278842a0/)
 - 📍 Based in **Strasbourg, France**
 - 🎓 3rd year at **Epitech**
 - 🏎️ Interests: Motor Sports & Travel
 
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/attilio-jaeger-a278842a0/)
+---
+
+### ✨ Thank you for stopping by!
+> "Thank you for taking the time to visit my profile. Whether you're here for a potential collaboration, a career opportunity, or just out of technical curiosity, I truly appreciate your interest!"
